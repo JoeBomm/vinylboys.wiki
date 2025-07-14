@@ -7,6 +7,6 @@ Collection of pages for logging development and decisions
 - [July 13](Jul-13)
   - Worked on some user stories and thought more about the requirements
   - ~1hr
--[July 14](Jul-14)
+- [July 14](Jul-14)
   - Researched vercel, serverless, outstanding questions from July 12 post. Decided on a tech stack (Keeping it simple with Next.js and Sqlite, not going serverless)
   - ~1hr
