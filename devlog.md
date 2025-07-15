@@ -10,3 +10,6 @@ Collection of pages for logging development and decisions
 - [July 14](Jul-14)
   - Researched vercel, serverless, outstanding questions from July 12 post. Decided on a tech stack (Keeping it simple with Next.js and Sqlite, not going serverless)
   - ~1hr
+- [July 15](Jul-15)
+  - Set up the Next.js app, added a sql-lite db, served hello, world! from the db
+  - 1.5hrs
