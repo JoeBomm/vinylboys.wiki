@@ -14,5 +14,5 @@ Collection of pages for logging development and decisions
   - Set up the Next.js app, added a sql-lite db, served hello, world! from the db
   - 1.5hrs
 - [July 16](Jul-16)
-  - started basic UI for PickCard, learned a bit about appRouter
+  - started basic UI for `PickCard`, learned a bit about appRouter
   - 0.75hrs
