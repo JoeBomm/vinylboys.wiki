@@ -16,3 +16,6 @@ Collection of pages for logging development and decisions
 - [July 16](Jul-16)
   - started basic UI for `PickCard`, learned a bit about appRouter
   - 0.75hrs
+- [July 17](Jul-17)
+  - Mostly worked on styling the card, set up a very basic zero state for the active user & non active user.
+  - 1hr
