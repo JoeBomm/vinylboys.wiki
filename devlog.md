@@ -19,3 +19,6 @@ Collection of pages for logging development and decisions
 - [July 17](Jul-17)
   - Mostly worked on styling the card, set up a very basic zero state for the active user & non active user.
   - 1hr
+- [July 18](Jul-18)
+  - Built out a basic schema & seeded the data all in [DBeaver](https://dbeaver.io/)
+  - 1.5hr
