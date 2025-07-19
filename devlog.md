@@ -22,3 +22,6 @@ Collection of pages for logging development and decisions
 - [July 18](Jul-18)
   - Built out a basic schema & seeded the data all in [DBeaver](https://dbeaver.io/)
   - 1.5hr
+- [July 19](Jul-19)
+  - Set up an endpoint to read actual data from the DB, hooked it up to the front end. Made a bit of a mess with my interfaces/props but I'll organize that after I get a proper API client class to inherit from. Need to define some routes and start using a JWT.
+  - 3.5hrs
