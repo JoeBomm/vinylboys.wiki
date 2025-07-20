@@ -25,3 +25,6 @@ Collection of pages for logging development and decisions
 - [July 19](Jul-19)
   - Set up an endpoint to read actual data from the DB, hooked it up to the front end. Made a bit of a mess with my interfaces/props but I'll organize that after I get a proper API client class to inherit from. Need to define some routes and start using a JWT. Did some research about JWTs and understand them way better now. Very cool
   - 3.5hrs
+- [July 20](Jul-20)
+  - Made sign & verify Jwt functions using jose. Unit tested with vitetest
+  - 3hrs
