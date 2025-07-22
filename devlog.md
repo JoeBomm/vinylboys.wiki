@@ -31,3 +31,6 @@ Collection of pages for logging development and decisions
 - [July 21](Jul-21)
   - Make simple login that sets auth_token, make wrapper to pass user info to handlers, update pick route to use new pattern
   - 2hrs
+- [July 22](Jul-22)
+  - Move login to it's own SSR page, refactor Home to SSR, in the middle of refactoring picks to use SSR
+  - 2hrs
