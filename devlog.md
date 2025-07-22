@@ -28,3 +28,6 @@ Collection of pages for logging development and decisions
 - [July 20](Jul-20)
   - Made sign & verify Jwt functions using jose. Unit tested with vitetest
   - 3hrs
+- [July 21](Jul-21)
+  - Make simple login that sets auth_token, make wrapper to pass user info to handlers, update pick route to use new pattern
+  - 2hrs
