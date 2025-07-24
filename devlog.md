@@ -34,3 +34,6 @@ Collection of pages for logging development and decisions
 - [July 22](Jul-22)
   - Move login to it's own SSR page, refactor Home to SSR, in the middle of refactoring picks to use SSR
   - 2hrs
+- [July 24](Jul-24)
+  - Refactor picks to SSR, set up project on laptop and wrestle dependencies (should have spent that hour containerizing)
+  - 2.5hrs
