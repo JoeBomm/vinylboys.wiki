@@ -38,5 +38,6 @@ Collection of pages for logging development and decisions
   - Refactor picks to SSR, set up project on laptop and wrestle dependencies (should have spent that hour containerizing)
   - 2.5hrs
 - [July 28](Jul-28)
+  - Live from Paris: Make reusable buttons, Start working on input form
   - Make reusable buttons, Start working on input form
   - 1.5hrs
