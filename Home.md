@@ -1,3 +1,3 @@
 Welcome to the vinylboys wiki!
 
-[Dev Log](devlog)
+[Dev Log](00devlog)
