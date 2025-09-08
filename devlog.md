@@ -49,7 +49,7 @@ Collection of pages for logging development and decisions
   - Getting back into a groove
   - Pick & Theme submission is working, nothing wild. Using cookies to store non sensitive data is pretty cool.
   - ~6 hrs this week, don't remember how much if any since last post.
-- [January 7](09-07)
+- [September 7](09-07)
   - Got auth working with Auth.js! was pushing off auth for a while, and now I wish I started with it! I rolled a lot of the important parts of my auth before finally biting the bullet and researching auth. In the middle of ripping out some of the stuff I wrote I considered just rolling forward with writing my own as this is a silly hobby project, but oh well. The simple JWT stuff lives in the git history.
   - Probably left some messes when moving from my jwt stuff to Auth.js, will clean up classes as I go. I think jwt was one of my only unit tests so far and it's gone :grimacing: 
   - ~8hrs between yesterday and today
