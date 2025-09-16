@@ -53,3 +53,6 @@ Collection of pages for logging development and decisions
 - Got auth working with Auth.js! was pushing off auth for a while, and now I wish I started with it! I rolled a lot of the important parts of my auth before finally biting the bullet and researching auth. In the middle of ripping out some of the stuff I wrote I considered just rolling forward with writing my own as this is a silly hobby project, but oh well. The simple JWT stuff lives in the git history.
 - Probably left some messes when moving from my jwt stuff to Auth.js, will clean up classes as I go. I think jwt was one of my only unit tests so far and it's gone :grimacing: 
 - ~8hrs between yesterday and today
+#### [September 16](09.16)
+- Account creation & redirect is done. I also added a header and am moving the login logout features to a profile button that displays a popover. I added a todo.md to track what needs to be done in the current feature branch and future branches as things come up.
+- ~6 hrs over the past week
