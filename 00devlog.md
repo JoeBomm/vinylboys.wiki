@@ -56,3 +56,6 @@ Collection of pages for logging development and decisions
 #### [September 16](09.16)
 - Account creation & redirect is done. I also added a header and am moving the login logout features to a profile button that displays a popover. I added a todo.md to track what needs to be done in the current feature branch and future branches as things come up.
 - ~6 hrs over the past week
+#### [September 27](09.27)
+- added a todo to track features as branches, finished and merged in `create-account-and-login` 
+- ~3 hrs since last update
