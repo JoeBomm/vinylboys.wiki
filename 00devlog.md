@@ -59,6 +59,6 @@ Collection of pages for logging development and decisions
 #### [September 27](09.27)
 - added a todo to track features as branches, finished and merged in `create-account-and-login` 
 - ~3 hrs since last update
-#### [November 9](11.09)
+#### [November 8](11.08)
 - Group management is done (aside from editing details), users can create a group, join a group, invite others to groups with link or a uuid that expires after an hour 
 - ~15 hrs since last update
